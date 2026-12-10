@@ -115,164 +115,149 @@
 	"sections": {
 		"list": [
 			{
-				"title": "General",
+				"title": "AI & Search",
 				"color": "green",
 				"align": "left",
 				"links": [
 					{
-						"name": "Portfolio",
-						"url": "https://cancellek.com",
-						"icon": "mdi:web"
+						"name": "ChatGPT",
+						"url": "https://chatgpt.com",
+						"icon": "mdi:robot"
 					},
 					{
-						"name": "Keybase",
-						"url": "https://keybase.io/",
-						"icon": "fa-brands:keybase"
+						"name": "DeepSeek",
+						"url": "https://chat.deepseek.com",
+						"icon": "mdi:chat"
 					},
 					{
-						"name": "GPT",
-						"url": "https://chat.openai.com/",
-						"icon": "simple-icons:openai"
+						"name": "Google",
+						"url": "https://google.com",
+						"icon": "mdi:google"
 					},
 					{
-						"name": "OCI",
-						"url": "https://www.oracle.com/cloud/",
-						"icon": "simple-icons:oracle"
+						"name": "Yandex",
+						"url": "https://yandex.com",
+						"icon": "mdi:magnify"
+					},
+					{
+						"name": "DuckDuckGo",
+						"url": "https://duckduckgo.com",
+						"icon": "mdi:duck"
 					}
 				]
 			},
 			{
-				"title": "Dev",
+				"title": "Personal & Dev",
 				"color": "magenta",
 				"align": "left",
 				"links": [
+					{
+						"name": "bthreehfour.com.ru",
+						"url": "https://bthreehfour.com.ru",
+						"icon": "mdi:web"
+					},
+					{
+						"name": "Tailscale",
+						"url": "https://login.tailscale.com/admin/machines",
+						"icon": "mdi:lan"
+					},
 					{
 						"name": "GitHub",
 						"url": "https://github.com",
 						"icon": "mdi:github"
 					},
 					{
-						"name": "GitLab",
-						"url": "https://gitlab.com",
-						"icon": "ph:gitlab-logo-simple-fill"
-					},
-					{
-						"name": "Dev.to",
-						"url": "https://dev.to",
-						"icon": "material-symbols:logo-dev"
-					},
-					{
-						"name": "Stack Overflow",
-						"url": "https://stackoverflow.com/",
-						"icon": "mdi:stack-overflow"
+						"name": "LeetCode",
+						"url": "https://leetcode.com",
+						"icon": "mdi:code-braces"
 					}
 				]
 			},
 			{
-				"title": "Social",
-				"color": "cyan",
-				"align": "left",
-				"links": [
-					{
-						"name": "Twitter",
-						"url": "https://twitter.com",
-						"icon": "mdi:twitter"
-					},
-					{
-						"name": "Mastodon",
-						"url": "https://mastodon.social/",
-						"icon": "ri:mastodon-fill"
-					},
-					{
-						"name": "Reddit",
-						"url": "https://reddit.com",
-						"icon": "mdi:reddit"
-					},
-					{
-						"name": "Polywork",
-						"url": "https://polywork.com",
-						"icon": "simple-icons:polywork"
-					}
-				]
-			},
-			{
-				"title": "Gaming",
-				"color": "red",
-				"align": "left",
-				"links": [
-					{
-						"name": "Polygon",
-						"url": "https://polygon.com",
-						"icon": "uil:polygon"
-					},
-					{
-						"name": "IGN",
-						"url": "https://ign.com",
-						"icon": "mdi:currency-sign"
-					},
-					{
-						"name": "RPS",
-						"url": "https://rockpapershotgun.com/",
-						"icon": "ph:toilet-paper-bold"
-					},
-					{
-						"name": "80lv",
-						"url": "https://80.lv/",
-						"icon": "tabler:hand-rock"
-					}
-				]
-			},
-			{
-				"title": "Science",
+				"title": "MIPT",
 				"color": "blue",
 				"align": "left",
 				"links": [
 					{
-						"name": "PopSci",
-						"url": "https://popsci.com/",
-						"icon": "material-symbols:science"
+						"name": "MIPT LMS",
+						"url": "https://lms.mipt.ru/login/index.php",
+						"icon": "mdi:school"
 					},
 					{
-						"name": "Space",
-						"url": "fa6-solid:user-astronaut",
-						"icon": "mdi:reddit"
-					},
-					{
-						"name": "NASA",
-						"url": "https://blogs.nasa.gov/",
-						"icon": "simple-icons:nasa"
-					},
-					{
-						"name": "ESA",
-						"url": "https://blogs.esa.int/",
-						"icon": "mdi:black-mesa"
+						"name": "MIPT Profile",
+						"url": "https://profile.mipt.ru",
+						"icon": "mdi:account"
 					}
 				]
 			},
 			{
-				"title": "Tech",
+				"title": "Mail & Social",
+				"color": "cyan",
+				"align": "left",
+				"links": [
+					{
+						"name": "Gmail",
+						"url": "https://mail.google.com",
+						"icon": "mdi:gmail"
+					},
+					{
+						"name": "Яндекс Почта",
+						"url": "https://mail.yandex.ru",
+						"icon": "mdi:email"
+					},
+					{
+						"name": "VK",
+						"url": "https://vk.ru",
+						"icon": "mdi:account-group"
+					},
+					{
+						"name": "X",
+						"url": "https://x.com",
+						"icon": "mdi:message-text"
+					}
+				]
+			},
+			{
+				"title": "Entertainment",
+				"color": "red",
+				"align": "left",
+				"links": [
+					{
+						"name": "YouTube",
+						"url": "https://youtube.com",
+						"icon": "mdi:youtube"
+					},
+					{
+						"name": "Яндекс Музыка",
+						"url": "https://music.yandex.ru",
+						"icon": "mdi:music"
+					},
+					{
+						"name": "Chess.com",
+						"url": "https://chess.com",
+						"icon": "mdi:chess-knight"
+					}
+				]
+			},
+			{
+				"title": "Shopping",
 				"color": "yellow",
 				"align": "left",
 				"links": [
 					{
-						"name": "TechCrunch",
-						"url": "https://techcrunch.com/",
-						"icon": "game-icons:techno-heart"
+						"name": "Ozon",
+						"url": "https://ozon.ru",
+						"icon": "mdi:cart"
 					},
 					{
-						"name": "Verge",
-						"url": "https://www.theverge.com/",
-						"icon": "arcticons:verge"
+						"name": "Wildberries",
+						"url": "https://wildberries.ru",
+						"icon": "mdi:shopping"
 					},
 					{
-						"name": "It's Foss",
-						"url": "https://itsfoss.com/",
-						"icon": "ri:mastodon-fill"
-					},
-					{
-						"name": "9To5 Linux",
-						"url": "https://9to5linux.com/",
-						"icon": "uil:linux"
+						"name": "Яндекс Маркет",
+						"url": "https://market.yandex.ru",
+						"icon": "mdi:basket"
 					}
 				]
 			}
