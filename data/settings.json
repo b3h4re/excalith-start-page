@@ -152,6 +152,11 @@
 				"align": "left",
 				"links": [
 					{
+						"name": "Odysseus",
+						"url": "https://odysseus.bthreehfour.com.ru",
+						"icon": "mdi:web"
+					},
+					{
 						"name": "bthreehfour.com.ru",
 						"url": "https://bthreehfour.com.ru",
 						"icon": "mdi:web"
@@ -186,6 +191,11 @@
 					{
 						"name": "MIPT Profile",
 						"url": "https://profile.mipt.ru",
+						"icon": "mdi:account"
+					},
+					{
+						"name": "Print MIPT",
+						"url": "https://8copy.ru/",
 						"icon": "mdi:account"
 					}
 				]
